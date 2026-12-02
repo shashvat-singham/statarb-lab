@@ -1,10 +1,20 @@
+<div align="center">
+<!-- hero -->
+
 # Stat Arb Lab
 
 **Most of what a pairs backtest finds is the search. This one counts it.**
 
-▶ **Live: https://statarb-lab.vercel.app**
+[![Live demo](https://img.shields.io/badge/Live%20demo-statarb--lab.vercel.app-2ea44f?style=for-the-badge&logo=vercel&logoColor=white)](https://statarb-lab.vercel.app)
 
----
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?logo=vitest&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
+
+<a href="https://statarb-lab.vercel.app"><img src="docs/demo/demo.gif" alt="Stat Arb Lab in action" width="880"></a>
+
+<sub>Recorded on the live site · <a href="docs/demo/demo.mp4">full-quality video (MP4)</a></sub>
+
+<!-- /hero -->
+</div>
 
 ## The study
 
@@ -132,3 +142,11 @@ npm run dev            # the page, at localhost:3000
 ## License
 
 MIT.
+
+## Tech stack
+
+Next.js · React · TypeScript · Vitest · Vercel
+
+## Deployment
+
+Deployed on Vercel from this repository: every push to the production branch ships automatically, and pushes that only touch this README or `docs/demo/` are skipped.
